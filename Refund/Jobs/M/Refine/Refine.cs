@@ -134,6 +134,7 @@ public class Refine : WarpToolsJobGpu, IClusterJob
 
     [UiBool("refine_doming", "Refine doming",
             helpText: "Refine doming (frame series only)")]
+    [RelayProperty]
     public bool RefineDoming { get; set; } = false;
 
     [UiBool("refine_stageangles", "Refine stage angles",
@@ -143,6 +144,7 @@ public class Refine : WarpToolsJobGpu, IClusterJob
 
     [UiBool("", "Refine volume warp",
             helpText: "Refine volume warp with a grid of XxYxZxT dimensions (tilt series only)")]
+    [RelayProperty]
     public bool RefineVolumeWarp { get; set; } = false;
 
     [UiInt4("", "Volume warp grid",
@@ -155,6 +157,7 @@ public class Refine : WarpToolsJobGpu, IClusterJob
 
     [UiBool("refine_tiltmovies", "Refine tilt movies",
             helpText: "Refine tilt movie alignments (tilt series only)")]
+    [RelayProperty]
     public bool RefineTiltMovies { get; set; } = false;
 
     #endregion
@@ -206,10 +209,12 @@ public class Refine : WarpToolsJobGpu, IClusterJob
 
     [UiBool("ctf_zernike2", "2nd order CTF aberrations",
             helpText: "Refine Zernike polynomials of 2nd order (slow)")]
+    [RelayProperty]
     public bool CtfZernike2 { get; set; } = false;
 
     [UiBool("ctf_zernike4", "4th order CTF aberrations",
             helpText: "Refine Zernike polynomials of 4th order (slow)")]
+    [RelayProperty]
     public bool CtfZernike4 { get; set; } = false;
 
     #endregion
